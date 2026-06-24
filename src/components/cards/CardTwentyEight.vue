@@ -23,7 +23,7 @@
 .qr-code-key {
     width: 100%;
     height: 100%;
-    background-image: url('@/assets/qr-code/qr-code-key-de.png');
+    background-image: url('@/assets/qr-code/qr-code-key-en.png');
     background-size: contain;
 }
 

@@ -54,7 +54,7 @@ export default {
 
                 const qrcodeKeyElements = el.querySelectorAll('.qr-code-key');
                 qrcodeKeyElements.forEach(code => {
-                    code.style.backgroundImage = `url(${require('@/assets/qr-code/qr-code-key-en.png')})`;
+                    code.style.backgroundImage = `url(${require('@/assets/qr-code/qr-code-key-nl.png')})`;
                 });
             } 
         }        
