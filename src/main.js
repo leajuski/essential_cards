@@ -36,7 +36,21 @@ const lang2locale = {
   'de-DE': 'de',
   'es-ES' : 'es',
   'nl-NL' : 'nl',
-  'es-LAT' : 'lat'
+  'es-LAT' : 'lat',
+  'pt-PT' : 'pt',
+  'hi-IN' : 'hi',
+  'it-IT' : 'it',
+  'zh-CN' : 'zh',
+  'ar-AR' : 'ar',
+  'ja-JP' : 'ja',
+  'id-ID' : 'id',
+  'ro-RO' : 'ro',
+  'el-GR' : 'el',
+  'fi-FI' : 'fi',
+  'da-DK' : 'da',
+  'ko-KR' : 'ko',
+  'tr-TR' : 'tr',
+  "pt-BR" : "br",
 }
 
 const languagesToFetch = Object.keys(lang2locale);
@@ -56,8 +70,8 @@ Promise.all(fetchPromises)
     });
     // Create the i18n instance only after fetching data
     const i18n = createI18n({
-      locale: "fr", // Replace with the desired default locale
-      fallbackLocale: "en",
+      locale: "nl", // Replace with the desired default locale
+      fallbackLocal: "en",
       messages: messages,
     });
 

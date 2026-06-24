@@ -68,8 +68,8 @@ export default {
             cardAllElements.forEach(logo => {
                 logo.style.top = `${326 * scaleFactor}px`;
                 logo.style.left = `${253 * scaleFactor}px`;
-                logo.style.width = `${108 * scaleFactor}px`;
-                logo.style.height = `${40 * scaleFactor}px`;
+                logo.style.width = `${101 * scaleFactor}px`;
+                logo.style.height = `${35 * scaleFactor}px`;
             });
 
             //front page compact logo
@@ -132,42 +132,6 @@ export default {
             });
         }
 
-        // PT-PT
-        if (currentLocale === 'pt' || currentLocale === 'br') { 
-            const logoElements = el.querySelectorAll('.local-logo');
-            logoElements.forEach(logo => {
-                logo.style.backgroundImage = `url(${require('@/assets/logo-pt.png')})`;
-            });
-            //front page
-            const logoContainerElements = el.querySelectorAll('.logo-container-front');
-            logoContainerElements.forEach(logo => {
-                logo.style.top = `${145.6 * scaleFactor}px`;
-                logo.style.left = `${62 * scaleFactor}px`;
-                logo.style.width = `${455 * scaleFactor}px`;
-                logo.style.height = `${144 * scaleFactor}px`;
-            });
-            const outlineContainerElements = el.querySelectorAll('.outline-container');
-            outlineContainerElements.forEach(logo => {
-                logo.style.top = `${273 * scaleFactor}px`;
-                logo.style.left = `${181 * scaleFactor}px`;
-                logo.style.fontSize = `${21.5 * scaleFactor}px`;
-            });
-            if (print === 'false') { //if print is true, the position is defined in the logoDirective
-            //last page
-            const logoBigContainerElements = el.querySelectorAll('.logo-container-big');
-                logoBigContainerElements.forEach(logo => {
-                    logo.style.top = `${282 * scaleFactor}px`;
-                    logo.style.left = `${111 * scaleFactor}px`;
-                    logo.style.width = `${224 * scaleFactor}px`; 
-                    logo.style.height = `${71 * scaleFactor}px`; 
-                });
-                const outlineBackContainerElements = el.querySelectorAll('.outline-container-back');
-                outlineBackContainerElements.forEach(outline => {
-                    outline.style.top = `${344 * scaleFactor}px`;
-                    outline.style.left = `${170 * scaleFactor}px`; 
-                });
-            }
-        }
         // FI-FI
         if (currentLocale === 'fi') { 
             const logoElements = el.querySelectorAll('.local-logo');
@@ -205,42 +169,7 @@ export default {
                 });
             }
         }
-        // TR-TR
-        if (currentLocale === 'tr') { 
-            const logoElements = el.querySelectorAll('.local-logo');
-            logoElements.forEach(logo => {
-                logo.style.backgroundImage = `url(${require('@/assets/logo-tr.png')})`;
-            });
-            //front page
-            const logoContainerElements = el.querySelectorAll('.logo-container-front');
-            logoContainerElements.forEach(logo => {
-                logo.style.top = `${145.6 * scaleFactor}px`;
-                logo.style.left = `${62 * scaleFactor}px`;
-                logo.style.width = `${422 * scaleFactor}px`;
-                logo.style.height = `${144 * scaleFactor}px`;
-            });
-            const outlineContainerElements = el.querySelectorAll('.outline-container');
-            outlineContainerElements.forEach(logo => {
-                logo.style.top = `${256 * scaleFactor}px`;
-                logo.style.left = `${165 * scaleFactor}px`;
-                logo.style.fontSize = `${21.5 * scaleFactor}px`;
-            });
-            if (print === 'false') { //if print is true, the position is defined in the logoDirective
-            //last page
-            const logoBigContainerElements = el.querySelectorAll('.logo-container-big');
-                logoBigContainerElements.forEach(logo => {
-                    logo.style.top = `${282 * scaleFactor}px`;
-                    logo.style.left = `${121 * scaleFactor}px`;
-                    logo.style.width = `${209 * scaleFactor}px`; 
-                    logo.style.height = `${71 * scaleFactor}px`; 
-                });
-                const outlineBackContainerElements = el.querySelectorAll('.outline-container-back');
-                outlineBackContainerElements.forEach(outline => {
-                    outline.style.top = `${337 * scaleFactor}px`;
-                    outline.style.left = `${173 * scaleFactor}px`; 
-                });
-            }
-        }
+
         // ZH-TPE
         if (currentLocale === 'tpe') { 
             const logoElements = el.querySelectorAll('.local-logo');
@@ -363,79 +292,6 @@ export default {
                 outlineBackContainerElements.forEach(outline => {
                     outline.style.top = `${350 * scaleFactor}px`;
                     outline.style.left = `${204 * scaleFactor}px`; 
-                });
-            }
-        }
-        // AR-AR
-        if (currentLocale === 'ar') { 
-            const logoElements = el.querySelectorAll('.local-logo');
-            logoElements.forEach(logo => {
-                logo.style.backgroundImage = `url(${require('@/assets/logo-ar.png')})`;
-            });
-            //front page
-            const logoContainerElements = el.querySelectorAll('.logo-container-front');
-            logoContainerElements.forEach(logo => {
-                logo.style.top = `${164.6 * scaleFactor}px`;
-                logo.style.left = `${62 * scaleFactor}px`;
-                logo.style.width = `${474 * scaleFactor}px`;
-                logo.style.height = `${124 * scaleFactor}px`;
-            });
-            const outlineContainerElements = el.querySelectorAll('.outline-container');
-            outlineContainerElements.forEach(outline => {
-                outline.style.top = `${269 * scaleFactor}px`;
-                outline.style.fontSize = `${24 * scaleFactor}px`;
-            });
-            if (print === 'false') { //if print is true, the position is defined in the logoDirective
-            //last page
-            const logoBigContainerElements = el.querySelectorAll('.logo-container-big');
-                logoBigContainerElements.forEach(logo => {
-                    logo.style.top = `${293 * scaleFactor}px`;
-                    logo.style.left = `${111 * scaleFactor}px`;
-                    logo.style.width = `${224 * scaleFactor}px`; 
-                    logo.style.height = `${58 * scaleFactor}px`; 
-                });
-                const outlineBackContainerElements = el.querySelectorAll('.outline-container-back');
-                outlineBackContainerElements.forEach(outline => {
-                    outline.style.top = `${340 * scaleFactor}px`;
-                    outline.style.left = `${161 * scaleFactor}px`;
-                    outline.style.padding = `${5 * scaleFactor}px`;
-                    outline.style.fontSize = `${12 * scaleFactor}px`;
-                });
-            }
-        }
-         // IT-IT
-         if (currentLocale === 'it') { 
-            const logoElements = el.querySelectorAll('.local-logo');
-            logoElements.forEach(logo => {
-                logo.style.backgroundImage = `url(${require('@/assets/logo-it.png')})`;
-            });
-            //front page
-            const logoContainerElements = el.querySelectorAll('.logo-container-front');
-            logoContainerElements.forEach(logo => {
-                logo.style.top = `${145.6 * scaleFactor}px`;
-                logo.style.left = `${62 * scaleFactor}px`;
-                logo.style.width = `${455 * scaleFactor}px`;
-                logo.style.height = `${144 * scaleFactor}px`;
-            });
-            const outlineContainerElements = el.querySelectorAll('.outline-container');
-            outlineContainerElements.forEach(logo => {
-                logo.style.top = `${273 * scaleFactor}px`;
-                logo.style.left = `${181 * scaleFactor}px`;
-                logo.style.fontSize = `${21.5 * scaleFactor}px`;
-            });
-            if (print === 'false') { //if print is true, the position is defined in the logoDirective
-            //last page
-            const logoBigContainerElements = el.querySelectorAll('.logo-container-big');
-                logoBigContainerElements.forEach(logo => {
-                    logo.style.top = `${282 * scaleFactor}px`;
-                    logo.style.left = `${111 * scaleFactor}px`;
-                    logo.style.width = `${224 * scaleFactor}px`; 
-                    logo.style.height = `${71 * scaleFactor}px`; 
-                });
-                const outlineBackContainerElements = el.querySelectorAll('.outline-container-back');
-                outlineBackContainerElements.forEach(outline => {
-                    outline.style.top = `${344 * scaleFactor}px`;
-                    outline.style.left = `${170 * scaleFactor}px`; 
                 });
             }
         }
@@ -654,41 +510,7 @@ export default {
             //     });
             // }
         }
-        if (currentLocale === 'ja') { 
-            // const logoElements = el.querySelectorAll('.local-logo');
-            // logoElements.forEach(logo => {
-            //     logo.style.backgroundImage = `url(${require('@/assets/logo-ja.png')})`;
-            // });
-            //front page
-            // const logoContainerElements = el.querySelectorAll('.logo-container-front');
-            // logoContainerElements.forEach(logo => {
-            //     logo.style.top = `${145.6 * scaleFactor}px`;
-            //     logo.style.left = `${62 * scaleFactor}px`;
-            //     logo.style.width = `${453 * scaleFactor}px`;
-            //     logo.style.height = `${192 * scaleFactor}px`;
-            // });
-            const outlineContainerElements = el.querySelectorAll('.outline-container');
-            outlineContainerElements.forEach(logo => {
-                logo.style.top = `${293 * scaleFactor}px`;
-                logo.style.left = `${181 * scaleFactor}px`;
-                logo.style.fontSize = `${21.5 * scaleFactor}px`;
-            });
-            if (print === 'false') { //if print is true, the position is defined in the logoDirective
-            //last page
-            // const logoBigContainerElements = el.querySelectorAll('.logo-container-big');
-            //     logoBigContainerElements.forEach(logo => {
-            //         logo.style.top = `${277 * scaleFactor}px`;
-            //         logo.style.left = `${122 * scaleFactor}px`;
-            //         logo.style.width = `${190 * scaleFactor}px`; 
-            //         logo.style.height = `${79 * scaleFactor}px`; 
-            //     });
-                const outlineBackContainerElements = el.querySelectorAll('.outline-container-back');
-                outlineBackContainerElements.forEach(outline => {
-                    outline.style.top = `${349 * scaleFactor}px`;
-                    outline.style.left = `${196 * scaleFactor}px`; 
-                });
-            }
-        }
+
         if (currentLocale === 'bg') { 
             const outlineContainerElements = el.querySelectorAll('.outline-container');
             outlineContainerElements.forEach(logo => {
@@ -830,42 +652,6 @@ export default {
             });
         }
 
-        if (currentLocale === 'zh') { 
-            const logoElements = el.querySelectorAll('.local-logo');
-            logoElements.forEach(logo => {
-                logo.style.backgroundImage = `url(${require('@/assets/logo-zh.png')})`;
-            });
-            //front page
-            const logoContainerElements = el.querySelectorAll('.logo-container-front');
-            logoContainerElements.forEach(logo => {
-                logo.style.top = `${161 * scaleFactor}px`;
-                logo.style.left = `${73 * scaleFactor}px`;
-                logo.style.width = `${441 * scaleFactor}px`;
-                logo.style.height = `${112 * scaleFactor}px`;
-            });
-            const outlineContainerElements = el.querySelectorAll('.outline-container');
-            outlineContainerElements.forEach(logo => {
-                logo.style.top = `${258  * scaleFactor}px`;
-                logo.style.left = `${171 * scaleFactor}px`;
-                logo.style.fontSize = `${18 * scaleFactor}px`;
-            });
-            if (print === 'false') { //if print is true, the position is defined in the logoDirective
-            //last page
-            const logoBigContainerElements = el.querySelectorAll('.logo-container-big');
-                logoBigContainerElements.forEach(logo => {
-                    logo.style.top = `${283 * scaleFactor}px`;
-                    logo.style.left = `${130 * scaleFactor}px`;
-                    logo.style.width = `${217 * scaleFactor}px`; 
-                    logo.style.height = `${55 * scaleFactor}px`; 
-                });
-                const outlineBackContainerElements = el.querySelectorAll('.outline-container-back');
-                outlineBackContainerElements.forEach(outline => {
-                    outline.style.top = `${339 * scaleFactor}px`;
-                    outline.style.left = `${173 * scaleFactor}px`; 
-                });
-            }
-        }
-
         if (currentLocale === 'et') { 
             const logoElements = el.querySelectorAll('.local-logo');
             logoElements.forEach(logo => {
@@ -896,52 +682,6 @@ export default {
                 outlineBackContainerElements.forEach(outline => {
                     outline.style.top = `${352 * scaleFactor}px`;
                     outline.style.left = `${199 * scaleFactor}px`; 
-                });
-            }
-        }
-
-        // HI-IN
-        if (currentLocale === 'hi') { 
-            const outlineContainerElements = el.querySelectorAll('.outline-container');
-            outlineContainerElements.forEach(logo => {
-                // logo.style.top = `${271 * scaleFactor}px`;
-                logo.style.left = `${202 * scaleFactor}px`;
-                logo.style.width = `${300 * scaleFactor}px`;
-            });
-        }
-
-        if (currentLocale === 'el') { 
-            const logoElements = el.querySelectorAll('.local-logo');
-            logoElements.forEach(logo => {
-                logo.style.backgroundImage = `url(${require('@/assets/logo-el.png')})`;
-            });
-            //front page
-            const logoContainerElements = el.querySelectorAll('.logo-container-front');
-            logoContainerElements.forEach(logo => {
-                logo.style.top = `${175.6 * scaleFactor}px`;
-                logo.style.left = `${62 * scaleFactor}px`;
-                logo.style.width = `${470 * scaleFactor}px`;
-                logo.style.height = `${116 * scaleFactor}px`;
-            });
-            const outlineContainerElements = el.querySelectorAll('.outline-container');
-            outlineContainerElements.forEach(logo => {
-                logo.style.top = `${280 * scaleFactor}px`;
-                logo.style.left = `${159 * scaleFactor}px`;
-                logo.style.fontSize = `${18 * scaleFactor}px`;
-            });
-            if (print === 'false') { //if print is true, the position is defined in the logoDirective
-            //last page
-            const logoBigContainerElements = el.querySelectorAll('.logo-container-big');
-                logoBigContainerElements.forEach(logo => {
-                    logo.style.top = `${290 * scaleFactor}px`;
-                    logo.style.left = `${124 * scaleFactor}px`;
-                    logo.style.width = `${230 * scaleFactor}px`; 
-                    logo.style.height = `${57 * scaleFactor}px`; 
-                });
-                const outlineBackContainerElements = el.querySelectorAll('.outline-container-back');
-                outlineBackContainerElements.forEach(outline => {
-                    outline.style.top = `${340 * scaleFactor}px`;
-                    outline.style.left = `${172 * scaleFactor}px`; 
                 });
             }
         }
