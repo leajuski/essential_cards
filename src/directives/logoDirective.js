@@ -259,21 +259,29 @@ export default {
                 logo.style.left = `${90 * scaleFactor}px`;
             });
 
-            const cardAllElements = el.querySelectorAll('.logo-container-front');
-             cardAllElements.forEach(logo => {
+            const logoFront = el.querySelectorAll('.logo-container-front');
+             logoFront.forEach(logo => {
                 logo.style.height = `${77 * scaleFactor}px`;
             });
 
+            const logoSmall = el.querySelectorAll('.logo-container');
+             logoSmall.forEach(logo => {
+                logo.style.left = `${247 * scaleFactor}px`;
+                logo.style.width = `${116 * scaleFactor}px`;
+                logo.style.height = `${36 * scaleFactor}px`;
+            });
+            
+
             const cardBackElements = el.querySelectorAll('.logo-container-back');
             cardBackElements.forEach(logo => {
-               logo.style.top = `${277 * scaleFactor}px`;
+               logo.style.top = `${303 * scaleFactor}px`;
                 logo.style.left = `${56 * scaleFactor}px`;
                 logo.style.width = `${190 * scaleFactor}px`;
                 logo.style.fontSize = `${69 * scaleFactor}px`;
             });
             const cardBackOUtlineElements = el.querySelectorAll('.outline-container-back');
             cardBackOUtlineElements.forEach(logo => {
-                logo.style.top = `${325 * scaleFactor}px`;
+                logo.style.top = `${342 * scaleFactor}px`;
                 logo.style.left = `${96 * scaleFactor}px`;
             });
 

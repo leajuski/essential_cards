@@ -30,5 +30,42 @@ export default {
             });
         }
         
+        if (currentLocale === 'pl') {
+            const titleSevenElements = el.querySelectorAll('#card15-text0');
+            titleSevenElements.forEach(title => {
+                title.style.fontSize = `${21 * scaleFactor}px`;  
+            });
+
+            const titleSevenBackElements = el.querySelectorAll('#card15-titleback-text0');
+            titleSevenBackElements.forEach(title => {
+                title.style.fontSize = `${21 * scaleFactor}px`;  
+            });
+
+            const setOneElements = el.querySelectorAll('.set-one');
+            setOneElements.forEach(title => {
+                title.style.fontSize = `${11 * scaleFactor}px`;  
+            });
+
+            const setTwoElements = el.querySelectorAll('.set-two');
+            setTwoElements.forEach(title => {
+                title.style.fontSize = `${11 * scaleFactor}px`;  
+            });
+
+
+            const setThreeElements = el.querySelectorAll('.set-three');
+            setThreeElements.forEach(title => {
+                title.style.fontSize = `${11 * scaleFactor}px`;  
+            });
+
+
+            const setFourElements = el.querySelectorAll('.set-four');
+            setFourElements.forEach(title => {
+                title.style.fontSize = `${11 * scaleFactor}px`;  
+            });
+
+
+            
+        }
+        
     },
 };
